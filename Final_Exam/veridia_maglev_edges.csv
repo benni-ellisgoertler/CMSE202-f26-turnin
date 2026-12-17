@@ -1,0 +1,17 @@
+settlement_a,settlement_b,travel_minutes
+Aster Landing,Borealis Vault,12
+Aster Landing,Cobalt Mesa,8
+Borealis Vault,Dune Terminus,15
+Cobalt Mesa,Gale Harbor,6
+Dune Terminus,Gale Harbor,10
+Gale Harbor,Ember Crossing,7
+Gale Harbor,Fallow Reach,9
+Gale Harbor,Halcyon Rise,5
+Ember Crossing,Fallow Reach,4
+Fallow Reach,Ione Shelf,11
+Halcyon Rise,Jarrah Dock,8
+Ione Shelf,Kiln Hollow,6
+Jarrah Dock,Kiln Hollow,7
+Kiln Hollow,Lumen Spire,9
+Halcyon Rise,Lumen Spire,13
+Dune Terminus,Ione Shelf,14
